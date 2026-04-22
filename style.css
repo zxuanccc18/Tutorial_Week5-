@@ -1,0 +1,86 @@
+body {
+    font-family: 'KristenICT', 'Microsoft YaHei', sans-serif;
+    background-color: #FFFDD0;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+header {
+background-color: #FFE21A
+background-image:none
+    background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), 
+   center/cover;
+    color:#5D4037 ;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid #E6A100
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+
+.place-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+}
+
+.place-card h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #4ca1af;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+
+.place-card img {
+    width: 31%; 
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 8px;
+    margin: 1%;
+    border: 1px solid #eee;
+}
+
+
+.place-card p {
+    font-size: 1.05rem;
+    color: #666;
+    margin-top: 15px;
+    text-align: justify;
+}
+
+
+@media (max-width: 768px) {
+    .place-card img {
+        width: 100%; 
+        margin: 5px 0;
+        height: auto;
+    }
+    
+    header h1 {
+        font-size: 1.8rem;
+    }
+}
